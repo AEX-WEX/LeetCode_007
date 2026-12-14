@@ -74,7 +74,7 @@ That creates `problems/arrays-hashing/0001-two-sum.py` from the template.
 | dynamic-programming | 0 |
 | greedy | 0 |
 | intervals | 0 |
-| math-geometry | 0 |
+| math-geometry | 1 |
 | bit-manipulation | 0 |
 
 ## Running a solution

@@ -27,5 +27,5 @@ python scripts/new_problem.py <number> <slug> <topic>
 | [dynamic-programming](dynamic-programming/) | 0 |
 | [greedy](greedy/) | 0 |
 | [intervals](intervals/) | 0 |
-| [math-geometry](math-geometry/) | 0 |
+| [math-geometry](math-geometry/) | 1 |
 | [bit-manipulation](bit-manipulation/) | 0 |
